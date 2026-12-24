@@ -1,0 +1,22 @@
+# Build outputs
+dist/
+*.apk
+*.aab
+*.zip
+
+# Android / Gradle
+app/.gradle/
+app/.idea/
+app/local.properties
+app/build/
+app/app/build/
+app/captures/
+*.iml
+*.jks
+*.keystore
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__MACOSX/
+*.swp

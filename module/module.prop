@@ -1,0 +1,6 @@
+id=misans_los24
+name=MiSans VF for LineageOS 24
+version=v4.009-r3
+versionCode=400903
+author=MiSans Module Builder
+description=MiSans Variable Font (v4.009) for LineageOS 24 (Android 17) & APatch 0.14.0. Tuned fuller weight curve (Regular=380, Medium=450, Bold=630) with customizable weight.conf; dynamically patches font_fallback.xml & fonts.xml.

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean geometric "M" + variable weight slider motif -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,68 V34 H36.5 L54,55.5 L71.5,34 H80 V68 H72 V45.5 L54,67 L36,45.5 V68 Z" />
+    <!-- Weight slider track -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M28,76 H80 A2.5,2.5 0 0,1 80,81 H28 A2.5,2.5 0 0,1 28,76 Z" />
+    <!-- Slider thumb -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,73 A5.5,5.5 0 1,1 59,84 A5.5,5.5 0 1,1 59,73 Z" />
+</vector>
