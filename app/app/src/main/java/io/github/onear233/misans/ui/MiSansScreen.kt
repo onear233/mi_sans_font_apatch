@@ -529,7 +529,7 @@ private fun PresetAndOffsetCard(
                     FilterChip(
                         selected = selected,
                         onClick = { onSelectPreset(preset) },
-                        label = { Text("${preset.title} · ${preset.description}") },
+                        label = { Text("${preset.title} (${preset.config.w400})") },
                         leadingIcon = if (selected) {
                             {
                                 Icon(
